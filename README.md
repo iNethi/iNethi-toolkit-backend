@@ -2,6 +2,23 @@
 
 The backend for the bespoke iNethi system.
 
+## Where to start
+
+* The iNethi Toolkit Backend is one component of the iNethi platform.
+* It does not work in isolation but as a key part of a complete working solution.
+* You are thus advised to visit the [iNethi Toolkit Installer Wiki](https://github.com/iNethi/iNethi-toolkit-installer/wiki) as a starting point. 
+* There are also dedicated pages on the iNethi Toolkit Backend:
+  
+| Topic  |
+| ------------- |
+| [iNethi Toolkit Backend Install Instructions ](https://github.com/iNethi/iNethi-toolkit-installer/wiki/Install-iNethi-Toolkit-Backend) |
+| [Keycloak and iNethi Toolkit Backend](https://github.com/iNethi/iNethi-toolkit-installer/wiki/iNethi-Toolkit-Backend-Detail) |
+| [iNethi Toolkit Backend and RADIUSdesk](https://github.com/iNethi/iNethi-toolkit-installer/wiki/iNethi-Toolkit-Backend-RADIUSdesk) |
+| [iNethi Toolkit Yoco integration](https://github.com/iNethi/iNethi-toolkit-backend/wiki/Yoco-Payment-Notes) |
+| [iNethi Toolkit Backend M-Pesa integration](https://github.com/iNethi/iNethi-toolkit-installer/wiki/iNethi-Toolkit-Backend-M-Pesa)  |
+
+
+
 ## Commands
 
 ### Prerequisites
